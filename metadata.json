@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Dua Clinic",
+  "description": "Your Trusted General Physician in Jalandhar, Punjab. Providing compassionate, accurate, and affordable healthcare for individuals and families. Open 7 days a week.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

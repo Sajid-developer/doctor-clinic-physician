@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-medical-blue: #0F6CBD;
+  --color-sky-blue: #3ABEF9;
+  --color-emerald-green: #1EB980;
+  --color-bg-light: #F7F9FC;
+  --color-dark-charcoal: #1F2937;
+  
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for premium touch */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Focus outline styles for accessibility */
+*:focus-visible {
+  outline: 2px solid #0F6CBD;
+  outline-offset: 2px;
+}
+
